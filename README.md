@@ -1,4 +1,4 @@
-# 🎤 Concert Tour Intelligence Service (2025–2026)
+# 🎤 Concert Tour Intelligence Service
 
 This project implements a Python-based AI assistant designed to manage and retrieve information related to upcoming **concert tours in 2025–2026**. It allows users to **ingest** relevant documents (like tour plans, schedules, and venue notes), and then **ask questions** based strictly on the ingested data — using a Retrieval-Augmented Generation (RAG) system. Optionally, users can also trigger **live web search** for up-to-date artist tour information.
 
